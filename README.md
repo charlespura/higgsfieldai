@@ -73,3 +73,7 @@ Deployment requires your own authenticated Cloudflare account. This repository c
 ## Sharing on GitHub
 
 Commit the source files, `package.json`, and `package-lock.json`. The `.gitignore` excludes dependencies, build output, screenshots, browser traces, runtime caches, and local environment files. No Git repository or GitHub publication is created automatically. Do not force-add ignored files; generated output can contain local machine paths.
+
+---
+
+Built by [Charles Pura](https://charlespuraportfolio.vercel.app) · [GitHub](https://github.com/charlespura)
